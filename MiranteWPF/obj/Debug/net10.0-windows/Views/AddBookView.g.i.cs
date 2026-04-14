@@ -52,7 +52,7 @@ namespace MiranteWPF.Views {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/MiranteWPF;V1.0.0.0;component/views/addbookview.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/MiranteWPF;component/views/addbookview.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\Views\AddBookView.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

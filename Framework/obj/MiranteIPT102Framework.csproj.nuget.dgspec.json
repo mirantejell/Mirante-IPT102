@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "D:\\MiranteWpf\\MiranteIPT102\\Framework\\MiranteIPT102Framework.csproj": {}
+    "D:\\MiranteIPT_102\\Mirante\\Framework\\MiranteIPT102Framework.csproj": {}
   },
   "projects": {
-    "D:\\MiranteWpf\\MiranteIPT102\\Domain\\MiranteIPT102Domain.csproj": {
+    "D:\\MiranteIPT_102\\Mirante\\Domain\\MiranteIPT102Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\MiranteWpf\\MiranteIPT102\\Domain\\MiranteIPT102Domain.csproj",
+        "projectUniqueName": "D:\\MiranteIPT_102\\Mirante\\Domain\\MiranteIPT102Domain.csproj",
         "projectName": "MiranteIPT102Domain",
-        "projectPath": "D:\\MiranteWpf\\MiranteIPT102\\Domain\\MiranteIPT102Domain.csproj",
-        "packagesPath": "C:\\Users\\88696\\.nuget\\packages\\",
-        "outputPath": "D:\\MiranteWpf\\MiranteIPT102\\Domain\\obj\\",
+        "projectPath": "D:\\MiranteIPT_102\\Mirante\\Domain\\MiranteIPT102Domain.csproj",
+        "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
+        "outputPath": "D:\\MiranteIPT_102\\Mirante\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\88696\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\USER\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -343,20 +343,20 @@
         }
       }
     },
-    "D:\\MiranteWpf\\MiranteIPT102\\Framework\\MiranteIPT102Framework.csproj": {
+    "D:\\MiranteIPT_102\\Mirante\\Framework\\MiranteIPT102Framework.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\MiranteWpf\\MiranteIPT102\\Framework\\MiranteIPT102Framework.csproj",
+        "projectUniqueName": "D:\\MiranteIPT_102\\Mirante\\Framework\\MiranteIPT102Framework.csproj",
         "projectName": "MiranteIPT102Framework",
-        "projectPath": "D:\\MiranteWpf\\MiranteIPT102\\Framework\\MiranteIPT102Framework.csproj",
-        "packagesPath": "C:\\Users\\88696\\.nuget\\packages\\",
-        "outputPath": "D:\\MiranteWpf\\MiranteIPT102\\Framework\\obj\\",
+        "projectPath": "D:\\MiranteIPT_102\\Mirante\\Framework\\MiranteIPT102Framework.csproj",
+        "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
+        "outputPath": "D:\\MiranteIPT_102\\Mirante\\Framework\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\88696\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\USER\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -371,11 +371,11 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "D:\\MiranteWpf\\MiranteIPT102\\Domain\\MiranteIPT102Domain.csproj": {
-                "projectPath": "D:\\MiranteWpf\\MiranteIPT102\\Domain\\MiranteIPT102Domain.csproj"
+              "D:\\MiranteIPT_102\\Mirante\\Domain\\MiranteIPT102Domain.csproj": {
+                "projectPath": "D:\\MiranteIPT_102\\Mirante\\Domain\\MiranteIPT102Domain.csproj"
               },
-              "D:\\MiranteWpf\\MiranteIPT102\\Repository\\Repository.csproj": {
-                "projectPath": "D:\\MiranteWpf\\MiranteIPT102\\Repository\\Repository.csproj"
+              "D:\\MiranteIPT_102\\Mirante\\Repository\\Repository.csproj": {
+                "projectPath": "D:\\MiranteIPT_102\\Mirante\\Repository\\Repository.csproj"
               }
             }
           }
@@ -699,20 +699,20 @@
         }
       }
     },
-    "D:\\MiranteWpf\\MiranteIPT102\\Repository\\Repository.csproj": {
+    "D:\\MiranteIPT_102\\Mirante\\Repository\\Repository.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\MiranteWpf\\MiranteIPT102\\Repository\\Repository.csproj",
+        "projectUniqueName": "D:\\MiranteIPT_102\\Mirante\\Repository\\Repository.csproj",
         "projectName": "Repository",
-        "projectPath": "D:\\MiranteWpf\\MiranteIPT102\\Repository\\Repository.csproj",
-        "packagesPath": "C:\\Users\\88696\\.nuget\\packages\\",
-        "outputPath": "D:\\MiranteWpf\\MiranteIPT102\\Repository\\obj\\",
+        "projectPath": "D:\\MiranteIPT_102\\Mirante\\Repository\\Repository.csproj",
+        "packagesPath": "C:\\Users\\USER\\.nuget\\packages\\",
+        "outputPath": "D:\\MiranteIPT_102\\Mirante\\Repository\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\88696\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\USER\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],

@@ -1,0 +1,8 @@
+D:\CLone\Mirante\MiranteData\bin\Debug\MiranteData.dacpac
+D:\CLone\Mirante\MiranteData\obj\Debug\MiranteData.sqlproj.AssemblyReference.cache
+D:\CLone\Mirante\MiranteData\obj\Debug\Model.xml
+D:\CLone\Mirante\MiranteData\obj\Debug\refactor.xml
+D:\CLone\Mirante\MiranteData\obj\Debug\postdeploy.sql
+D:\CLone\Mirante\MiranteData\obj\Debug\predeploy.sql
+D:\CLone\Mirante\MiranteData\obj\Debug\MiranteData.dll
+D:\CLone\Mirante\MiranteData\obj\Debug\MiranteData.pdb

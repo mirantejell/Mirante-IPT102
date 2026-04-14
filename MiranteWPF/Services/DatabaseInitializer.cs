@@ -17,8 +17,6 @@ public class DatabaseInitializer
         await CreateDatabaseIfNotExistsAsync();
         await CreateTableIfNotExistsAsync();
         await CreateStoredProceduresAsync();
-        await CreateEmployeeTableIfNotExistsAsync();
-        await CreateEmployeeStoredProceduresAsync();
     }
 
     private async Task CreateDatabaseIfNotExistsAsync()
@@ -148,90 +146,4 @@ public class DatabaseInitializer
         }
     }
 
-    private async Task CreateEmployeeTableIfNotExistsAsync()
-    {
-        using var connection = new SqlConnection(_connectionString);
-        await connection.OpenAsync();
-
-        var sql = @"
-            IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'StudentTable')
-            BEGIN
-                CREATE TABLE StudentTable (
-                    StudentId  INT IDENTITY(1,1) NOT NULL PRIMARY KEY,
-                    FirstName  NVARCHAR(100) NOT NULL,
-                    LastName   NVARCHAR(100) NOT NULL,
-                    Age        INT NOT NULL,
-                    Course     NVARCHAR(100) NOT NULL
-                )
-            END";
-
-        using var cmd = new SqlCommand(sql, connection);
-        await cmd.ExecuteNonQueryAsync();
-    }
-
-    private async Task CreateEmployeeStoredProceduresAsync()
-    {
-        using var connection = new SqlConnection(_connectionString);
-        await connection.OpenAsync();
-
-        var procedures = new[]
-        {
-            @"IF NOT EXISTS (SELECT * FROM sys.procedures WHERE name = 'CreateStudent')
-              BEGIN
-                  EXEC('CREATE PROCEDURE dbo.CreateStudent
-                      @FirstName NVARCHAR(100), @LastName NVARCHAR(100), @Age INT, @Course NVARCHAR(100)
-                  AS BEGIN
-                      INSERT INTO StudentTable (FirstName, LastName, Age, Course)
-                      VALUES (@FirstName, @LastName, @Age, @Course)
-                  END')
-              END",
-
-            @"IF NOT EXISTS (SELECT * FROM sys.procedures WHERE name = 'UpdateStudent')
-              BEGIN
-                  EXEC('CREATE PROCEDURE dbo.UpdateStudent
-                      @StudentId INT, @FirstName NVARCHAR(100), @LastName NVARCHAR(100), @Age INT, @Course NVARCHAR(100)
-                  AS BEGIN
-                      UPDATE StudentTable
-                      SET FirstName = @FirstName, LastName = @LastName, Age = @Age, Course = @Course
-                      WHERE StudentId = @StudentId
-                  END')
-              END",
-
-            @"IF NOT EXISTS (SELECT * FROM sys.procedures WHERE name = 'DeleteStudent')
-              BEGIN
-                  EXEC('CREATE PROCEDURE dbo.DeleteStudent
-                      @StudentId INT
-                  AS BEGIN
-                      DELETE FROM StudentTable WHERE StudentId = @StudentId
-                  END')
-              END",
-
-            @"IF NOT EXISTS (SELECT * FROM sys.procedures WHERE name = 'GetAllStudents')
-              BEGIN
-                  EXEC('CREATE PROCEDURE dbo.GetAllStudents
-                  AS BEGIN
-                      SELECT StudentId, FirstName, LastName, Age, Course
-                      FROM StudentTable
-                      ORDER BY LastName, FirstName
-                  END')
-              END",
-
-            @"IF NOT EXISTS (SELECT * FROM sys.procedures WHERE name = 'ReadStudentById')
-              BEGIN
-                  EXEC('CREATE PROCEDURE dbo.ReadStudentById
-                      @StudentId INT
-                  AS BEGIN
-                      SELECT StudentId, FirstName, LastName, Age, Course
-                      FROM StudentTable
-                      WHERE StudentId = @StudentId
-                  END')
-              END"
-        };
-
-        foreach (var procedureSql in procedures)
-        {
-            using var cmd = new SqlCommand(procedureSql, connection);
-            await cmd.ExecuteNonQueryAsync();
-        }
-    }
 }
